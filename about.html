@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hobby & Strengths/Weaknesses</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #e0f7fa 0%, #b0bec5 100%);
+    margin: 0;
+    padding: 0;
+    color: #263238;
+  }
+  .page-table {
+    width: 92%;
+    margin: 32px auto;
+    border: 0;
+    background: rgba(224,247,250,0.97);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(176,190,197,0.18), 0 2px 8px rgba(224,247,250,0.12);
+  }
+  .nav-table { width: 100%; border-collapse: collapse; }
+  .nav-table td {
+    padding: 16px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    background: linear-gradient(90deg, #b0bec5 0%, #e0f7fa 100%);
+    border-right: 2px solid #e0f7fa;
+    color: #263238;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+  }
+  .nav-table td:last-child { border-right: none; }
+  .nav-table td a {
+    text-decoration: none;
+    color: #263238;
+    display: block;
+    transition: color 0.2s;
+  }
+  .nav-table td:hover, .nav-table td.active {
+    background: linear-gradient(90deg, #e0f7fa 0%, #b0bec5 100%);
+    color: #607d8b;
+  }
+  .main-content {
+    background: linear-gradient(120deg, #e0f7fa 0%, #b0bec5 100%);
+    padding: 36px;
+  }
+  .box {
+    background: linear-gradient(120deg, #b0bec5 0%, #e0f7fa 100%);
+    padding: 24px;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(176,190,197,0.10);
+    animation: fadeIn 0.6s ease;
+    margin-bottom: 28px;
+    border: 2px solid #90caf9;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  h2 {
+    color: #1976d2;
+    margin-bottom: 18px;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #90caf944;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    line-height: 1.8;
+  }
+  table td {
+    padding: 8px 12px;
+    vertical-align: middle;
+  }
+  .box h4 {
+    color: #1976d2;
+    font-size: 1.2rem;
+    margin-top: 0;
+    text-shadow: 0 1px 4px #90caf944;
+  }
+  input[type="text"] {
+    border: 2px solid #90caf9;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    background: #e0f7fa;
+    color: #263238;
+    box-shadow: 0 1px 4px #90caf944;
+  }
+  input[type="radio"], input[type="checkbox"] {
+    accent-color: #1976d2;
+    margin-right: 4px;
+  }
+  input[type="submit"] {
+    background: linear-gradient(90deg, #1976d2 0%, #90caf9 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #90caf944;
+    transition: background 0.2s;
+  }
+  input[type="submit"]:hover {
+    background: linear-gradient(90deg, #90caf9 0%, #1976d2 100%);
+    color: #e0f7fa;
+  }
+  footer {
+    background: linear-gradient(90deg, #1976d2 0%, #90caf9 100%);
+    text-align: center;
+    padding: 18px;
+    font-weight: bold;
+    color: #e0f7fa;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    border-top: 2px solid #1976d2;
+  }
+  @media screen and (max-width:900px) {
+    .main-content table tr { display: block; }
+    .box { margin-bottom: 20px; }
+    .main-content { padding: 12px; }
+  }
+</style>
+</head>
+<body>
+<table class="page-table">
+<tr>
+<td colspan="2">
+<table class="nav-table">
+<tr>
+<td><a href="home.html">HOME</a></td>
+<td><a href="contact.html">CONTACT</a></td>
+<td><a href="games.html">HOBBY</a></td>
+<td class="active"><a href="about.html">ABOUT</a></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="2" class="main-content">
+<div class="box">
+  <h2>About Timothy</h2>
+  <form>
+    <label for="Name"><b>Name:</b></label>
+    <input type="text" id="Name" name="Name" value="T.M"><br><br>
+    <label for="Glevel"><b>Grade Level:</b></label>
+    <input type="text" id="Glevel" name="Glevel" value="10"><br><br>
+    <label for="Section"><b>Section:</b></label>
+    <input type="text" id="Section" name="Section" value="OLGC"><br><br>
+    <label><b>Sex:</b></label><br>
+    <input type="radio" id="Male" name="like" value="Male" checked>
+    <label for="Male">Male</label>
+    <input type="radio" id="Female" name="like" value="Female">
+    <label for="Female">Female</label><br><br>
+    <label><b>Strengths:</b></label><br>
+    <input type="checkbox" id="spot1" name="Spot1" value="Teamwork" checked>
+    <label for="spot1">Teamwork</label>
+    <input type="checkbox" id="spot2" name="Spot2" value="Quick learning" checked>
+    <label for="spot2">Quick learning</label>
+    <input type="checkbox" id="spot3" name="Spot3" value="Creative thinking">
+    <label for="spot3">Creative thinking</label>
+    <input type="checkbox" id="spot4" name="Spot4" value="Adaptability">
+    <label for="spot4">Adaptability</label>
+    <input type="checkbox" id="spot5" name="Spot5" value="Friendly">
+    <label for="spot5">Friendly</label>
+    <input type="checkbox" id="spot6" name="Spot6" value="Music Lover">
+    <label for="spot6">Music Lover</label>
+    <input type="checkbox" id="spot7" name="Spot7" value="Playing with friends">
+    <label for="spot7">Playing with friends</label>
+    <input type="checkbox" id="spot8" name="Spot8" value="Exploring technology">
+    <label for="spot8">Exploring technology</label>
+    <input type="checkbox" id="spot9" name="Spot9" value="Anime">
+    <label for="spot9">Anime</label><br><br>
+    <label><b>Weaknesses:</b></label><br>
+    <input type="checkbox" id="wspot1" name="WSpot1" value="Overthinking" checked>
+    <label for="wspot1">Overthinking</label>
+    <input type="checkbox" id="wspot2" name="WSpot2" value="Shyness" checked>
+    <label for="wspot2">Shyness</label>
+    <input type="checkbox" id="wspot3" name="WSpot3" value="Impatience">
+    <label for="wspot3">Impatience</label>
+    <input type="checkbox" id="wspot4" name="WSpot4" value="Losing internet">
+    <label for="wspot4">Losing internet</label>
+    <input type="checkbox" id="wspot5" name="WSpot5" value="Hard to say no">
+    <label for="wspot5">Hard to say no</label>
+    <input type="checkbox" id="wspot6" name="WSpot6" value="Arts">
+    <label for="wspot6">Arts</label>
+    <input type="checkbox" id="wspot7" name="WSpot7" value="Writing">
+    <label for="wspot7">Writing</label>
+    <input type="checkbox" id="wspot8" name="WSpot8" value="Drawing">
+    <label for="wspot8">Drawing</label>
+    <input type="checkbox" id="wspot9" name="WSpot9" value="Dancing">
+    <label for="wspot9">Dancing</label><br><br>
+    <input type="submit" value="Submit"><br><br>
+  </form>
+</div>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<footer>
+© 2026 Timothy Majarucon.
+</footer>
+</td>
+</tr>
+</table>
+</body>
+</html>

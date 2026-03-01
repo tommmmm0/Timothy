@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Information</title>
+<style>
+	body {
+		font-family: 'Segoe UI', Arial, sans-serif;
+		background: linear-gradient(120deg, #e0f7fa 0%, #b0bec5 100%);
+		margin: 0;
+		padding: 0;
+		color: #263238;
+	}
+	.page-table {
+		width: 92%;
+		margin: 32px auto;
+		border: 0;
+		background: rgba(224,247,250,0.97);
+		border-radius: 18px;
+		overflow: hidden;
+		box-shadow: 0 8px 32px rgba(176,190,197,0.18), 0 2px 8px rgba(224,247,250,0.12);
+	}
+	.nav-table { width: 100%; border-collapse: collapse; }
+	.nav-table td {
+		padding: 16px;
+		font-size: 20px;
+		font-weight: bold;
+		text-align: center;
+		background: linear-gradient(90deg, #b0bec5 0%, #e0f7fa 100%);
+		border-right: 2px solid #e0f7fa;
+		color: #263238;
+		letter-spacing: 1px;
+		transition: background 0.3s;
+	}
+	.nav-table td:last-child { border-right: none; }
+	.nav-table td a {
+		text-decoration: none;
+		color: #263238;
+		display: block;
+		transition: color 0.2s;
+	}
+	.nav-table td:hover, .nav-table td.active {
+		background: linear-gradient(90deg, #e0f7fa 0%, #b0bec5 100%);
+		color: #607d8b;
+	}
+	.main-content {
+		background: linear-gradient(120deg, #e0f7fa 0%, #b0bec5 100%);
+		padding: 36px;
+	}
+	.box {
+		background: linear-gradient(120deg, #b0bec5 0%, #e0f7fa 100%);
+		padding: 24px;
+		border-radius: 18px;
+		box-shadow: 0 4px 16px rgba(176,190,197,0.10);
+		animation: fadeIn 0.6s ease;
+		margin-bottom: 28px;
+		border: 2px solid #90caf9;
+	}
+	@keyframes fadeIn {
+		from { opacity: 0; transform: translateY(12px); }
+		to { opacity: 1; transform: translateY(0); }
+	}
+	h2 {
+		color: #1976d2;
+		margin-bottom: 18px;
+		font-size: 2rem;
+		letter-spacing: 1px;
+		text-shadow: 0 2px 8px #90caf944;
+	}
+	ul {
+		list-style: none;
+		padding: 0;
+		line-height: 1.8;
+	}
+	table td {
+		padding: 8px 12px;
+		vertical-align: middle;
+	}
+	table img {
+		border-radius: 12px;
+		box-shadow: 0 2px 12px #fc575e44;
+		border: 2px solid #f7b42c;
+	}
+	.box h4 {
+		color: #1976d2;
+		font-size: 1.2rem;
+		margin-top: 0;
+		text-shadow: 0 1px 4px #90caf944;
+	}
+	footer {
+		background: linear-gradient(90deg, #1976d2 0%, #90caf9 100%);
+		text-align: center;
+		padding: 18px;
+		font-weight: bold;
+		color: #e0f7fa;
+		font-size: 1.1rem;
+		letter-spacing: 1px;
+		border-top: 2px solid #1976d2;
+	}
+	@media screen and (max-width:900px) {
+		.main-content table tr { display: block; }
+		.box { margin-bottom: 20px; }
+		.main-content { padding: 12px; }
+	}
+</style>
+</head>
+<body>
+<table class="page-table">
+<tr>
+<td colspan="2">
+<table class="nav-table">
+<tr>
+<td><a href="home.html">HOME</a></td>
+<td class="active"><a href="contact.html">CONTACT</a></td>
+<td><a href="games.html">HOBBY</a></td>
+<td><a href="about.html">ABOUT</a></td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="2" class="main-content">
+<div class="contact-box" style="animation: fadeIn 0.6s ease;">
+	<h2>Contact Me</h2>
+	<form class="contact-form">
+		<div class="form-group">
+			<label for="name">Name</label>
+			<input type="text" id="name" name="name" placeholder="Your Name" required>
+		</div>
+		<div class="form-group">
+			<label for="email">Email</label>
+			<input type="email" id="email" name="email" placeholder="your@email.com" required>
+		</div>
+		<div class="form-group">
+			<label for="message">Message</label>
+			<textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+		</div>
+		<button type="submit">Send Message</button>
+	</form>
+	<div class="contact-details">
+		<h4>Or reach me at:</h4>
+		<ul>
+			<li><b>Email:</b> timothy.majarucon@email.com</li>
+			<li><b>Phone:</b> +63 235523235</li>
+			<li><b>Location:</b> Banga, South Cotabato</li>
+		</ul>
+	</div>
+</div>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<footer>
+© 2026 Timothy Majarucon.
+</footer>
+</td>
+</tr>
+</table>
+</body>
+</html>
+</style>
